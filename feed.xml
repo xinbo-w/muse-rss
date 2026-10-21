@@ -1,91 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
-<channel>
-  <title>The Station — Curated Episodes</title>
-  <description>Hand-picked episodes from public podcasts: Think Fast, Talk Smart; Cautionary Tales; The Knowledge Project; 99% Invisible; EconTalk; Rationally Speaking; Twenty Thousand Hertz. Episodes stream from the original publishers.</description>
-  <language>en-us</language>
-  <itunes:explicit>false</itunes:explicit>
-  <itunes:image href="https://img.transistorcdn.com/PnQH0uXqoWcTGWFJMZsyxcW4a_UTMcBsEmtAQtejWjU/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9kMTFm/MzE2MzEwOTVhNTYy/YjVjYzBlYWJmZWJm/ZjM5ZS5wbmc.jpg"/>
-  <item>
-    <title>330. Quick Thinks: A CLEAR Way Through Conflict</title>
-    <description>From Think Fast, Talk Smart. “Conflicts in relationships might be unpleasant, but they aren’t inherently bad. In fact, they’re essential.” Conflict rarely gives us time to prepare. A sharp comment, unexpected criticism, or sudden disagreement can trigger strong emotions precisely when we need to communicate most clearly. But handled well, conflict can strengthen relationships, improve outcomes, and</description>
-    <enclosure url="https://mgln.ai/e/p155759/op3.dev/e/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/tracking.swap.fm/track/zA4xtlPBvf2K1K9zesjz/media.transistor.fm/ab719a3a/09a09a53.mp3" length="14616690" type="audio/mpeg"/>
-    <guid isPermaLink="false">station-TFTS-954e8153-62cc-45a7-a670-5e2180046121</guid>
-    <pubDate>Wed, 21 Oct 2026 14:00:00 -0000</pubDate>
-    <itunes:duration>913</itunes:duration>
+  <channel>
+    <title>The Station — Curated Episodes</title>
+    <link>https://github.com/xinbo-w/muse-rss</link>
+    <description>Hand-picked episodes from public podcasts, selected by reading the content first: Think Fast, Talk Smart; Cautionary Tales; EconTalk. Episodes stream from the original publishers.</description>
+    <language>en-us</language>
+    <itunes:author>The Station</itunes:author>
     <itunes:image href="https://img.transistorcdn.com/PnQH0uXqoWcTGWFJMZsyxcW4a_UTMcBsEmtAQtejWjU/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9kMTFm/MzE2MzEwOTVhNTYy/YjVjYzBlYWJmZWJm/ZjM5ZS5wbmc.jpg"/>
-  </item>
-  <item>
-    <title>331. Matchmaker Mindset: How to Make Yourself Memorable in Any Conversation</title>
-    <description>From Think Fast, Talk Smart. “Boredom is just the enemy of conversation.” Small talk doesn’t have to be boring. For matchmaker and dating coach Rachel Greenwald , better conversations start with a little preparation and a willingness to move beyond predictable questions toward the stories that make people memorable. In this episode</description>
-    <enclosure url="https://mgln.ai/e/p155759/op3.dev/e/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/tracking.swap.fm/track/zA4xtlPBvf2K1K9zesjz/media.transistor.fm/78f12f39/7e156c7c.mp3" length="23466127" type="audio/mpeg"/>
-    <guid isPermaLink="false">station-TFTS-56733de0-56c7-4552-a91e-2a40c86ee893</guid>
-    <pubDate>Tue, 20 Oct 2026 14:00:00 -0000</pubDate>
-    <itunes:duration>1465</itunes:duration>
-    <itunes:image href="https://img.transistorcdn.com/PnQH0uXqoWcTGWFJMZsyxcW4a_UTMcBsEmtAQtejWjU/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9kMTFm/MzE2MzEwOTVhNTYy/YjVjYzBlYWJmZWJm/ZjM5ZS5wbmc.jpg"/>
-  </item>
-  <item>
-    <title>Talent, Time and Money: The Curse of General Magic</title>
-    <description>From Cautionary Tales with Tim Harford. It&#x27;s 1990. A new company called General Magic is going to build its vision of the future: the smart phone. They have talent, almost unlimited cash, and a 15 year head start on the iPhone. What could go wrong? This episode was based, with permission, on David Epstein&#x27;s book Inside the Box: How Constraints Make us Better . For a list of sources, see the show notes. Joi</description>
-    <enclosure url="https://podtrac.com/pts/redirect.mp3/pdrl.fm/18db03/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/c0ae8c6e-22f0-4e9b-ac1c-ae390037ac53/19e5a41d-87d8-4bc6-b32d-b4c10125f7ed/audio.mp3?utm_source=Podcast&amp;in_playlist=7f5a4714-6b10-4ccf-a424-ae390037ac70" length="37124261" type="audio/mpeg"/>
-    <guid isPermaLink="false">station-CT-19e5a41d-87d8-4bc6-b32d-b4c10125f7ed</guid>
-    <pubDate>Mon, 19 Oct 2026 14:00:00 -0000</pubDate>
-    <itunes:duration>2316</itunes:duration>
-    <itunes:image href="https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/c0ae8c6e-22f0-4e9b-ac1c-ae390037ac53/7f5a4714-6b10-4ccf-a424-ae390037ac70/image.jpg?t=1650471153&amp;size=Large"/>
-  </item>
-  <item>
-    <title>The DeLorean Saga: Fraud, Drugs and Marty McFly&#x27;s Car - with Business History</title>
-    <description>From Cautionary Tales with Tim Harford. This is a special crossover episode with Business History. John DeLorean was a visionary who wanted to create a futuristic new sports car - a stainless steel marvel with distinctive gull-wing doors. The British Government agreed to finance the project, provided he built his factory in a troubled part of No</description>
-    <enclosure url="https://podtrac.com/pts/redirect.mp3/pdrl.fm/18db03/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/c0ae8c6e-22f0-4e9b-ac1c-ae390037ac53/953b2199-1b20-4770-b8e0-b4ac014a24d5/audio.mp3?utm_source=Podcast&amp;in_playlist=7f5a4714-6b10-4ccf-a424-ae390037ac70" length="47168683" type="audio/mpeg"/>
-    <guid isPermaLink="false">station-CT-953b2199-1b20-4770-b8e0-b4ac014a24d5</guid>
-    <pubDate>Sun, 18 Oct 2026 14:00:00 -0000</pubDate>
-    <itunes:duration>2944</itunes:duration>
-    <itunes:image href="https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/c0ae8c6e-22f0-4e9b-ac1c-ae390037ac53/7f5a4714-6b10-4ccf-a424-ae390037ac70/image.jpg?t=1650471153&amp;size=Large"/>
-  </item>
-  <item>
-    <title>Charlie Munger&#x27;s Interview with Todd Combs</title>
-    <description>From The Knowledge Project. I&#x27;m excited to share this previously unreleased 2022 conversation between Charlie Munger and Todd Combs. As with any Munger talk, the subjects are both deep and wide. I&#x27;ve pulled out the ideas that most resonated with me. You&#x27;ll learn how Munger recognized people worth betting on, chose problems worth solving, and turned a long attention span into an unfair advantage. I also unpack one of Berks</description>
-    <enclosure url="https://pdst.fm/e/traffic.megaphone.fm/FSMI1268496115.mp3" length="0" type="audio/mpeg"/>
-    <guid isPermaLink="false">station-KP-51637684-c105-11f1-8533-5f8d8fa01772</guid>
-    <pubDate>Sat, 17 Oct 2026 14:00:00 -0000</pubDate>
-    <itunes:duration>1231</itunes:duration>
-    <itunes:image href="https://megaphone.imgix.net/podcasts/9c0d00ea-df1d-11ef-9477-2b8336fcd8e9/image/3855100ababcb5d382acf59787f97a6b.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"/>
-  </item>
-  <item>
-    <title>The Problem With Football Helmets</title>
-    <description>From 99% Invisible. Football helmets can prevent devastating injuries, but they may also help make an inherently violent game feel safer than it really is. Subscribe to SiriusXM Podcasts+ to listen to new episodes of 99% Invisible ad-free and a whole week early. Start a free trial now on Apple Podcasts or by visiting siriusxm.com/pod</description>
-    <enclosure url="https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/7c400d37-2342-4e66-a3f0-a345d68d5a26/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&amp;awEpisodeId=7c400d37-2342-4e66-a3f0-a345d68d5a26&amp;feed=BqbsxVfO" length="41925534" type="audio/mpeg"/>
-    <guid isPermaLink="false">station-99PI-365da1ae-e35e-4665-98ba-d705f0b4dce2</guid>
-    <pubDate>Fri, 16 Oct 2026 14:00:00 -0000</pubDate>
-    <itunes:duration>2599</itunes:duration>
-    <itunes:image href="https://image.simplecastcdn.com/images/8436e3c1-2479-4466-ac48-fa58259960bb/a6d5b177-ab5d-430d-b3f2-b393a09d8101/3000x3000/sxm-cover-99percentinvisible-r2025-3000x3000-final.jpg?aid=rss_feed"/>
-  </item>
-  <item>
-    <title>Incentives Are for Losers (with Adam Mastroianni)</title>
-    <description>From EconTalk. Incentives matter, sure. But what should you do when following the incentives means quietly participating in something wrong? Psychologist Adam Mastroianni argues that obeying bad incentives--shading a headline for clicks, keeping the found wallet because no one&#x27;s watching--is &quot;loser behavior,&quot; a surrender of the hardest and most human task: figuring out right from wrong for yourself. In this w</description>
-    <enclosure url="https://cdn.simplecast.com/media/audio/transcoded/14ea66f7-768f-433c-bff1-0b34ab517bf9/6fdba516-8381-43b0-b29f-59d05512b693/episodes/audio/group/3c2c9f63-07f9-4d05-803a-ca1450ff109c/group-item/470cf690-4fd8-436d-985a-0681454fcc08/128_default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="62539538" type="audio/mpeg"/>
-    <guid isPermaLink="false">station-ET-71bab1ff-64f1-4931-8639-f9bd34dcd033</guid>
-    <pubDate>Thu, 15 Oct 2026 14:00:00 -0000</pubDate>
-    <itunes:duration>3889</itunes:duration>
-    <itunes:image href="https://image.simplecastcdn.com/images/4ca709a1-1918-43a4-9035-1176b5aa9f2b/b8c673f8-58e7-4d4a-ab02-f83c2fd463c4/3000x3000/econtalknewbluecover1400.jpg?aid=rss_feed"/>
-  </item>
-  <item>
-    <title>How to be a data detective (Tim Harford)</title>
-    <description>From Rationally Speaking. When you see a statistic reported in the news, like &quot;10% of University of California Berkeley students were homeless this year,&quot; how do you evaluate it? You shouldn&#x27;t blindly accept every statistic you read. But neither should you reject everything that sounds surprising. Tim Harford, economist and author of The Data Detective: Ten Easy Rules to Make Sense of Statistics , talks about th</description>
-    <enclosure url="https://traffic.libsyn.com/secure/rationallyspeakingpodcast/RS_Episode_256.mp3?dest-id=182214" length="60568121" type="audio/mpeg"/>
-    <guid isPermaLink="false">station-RS-761b8c2c-ff0a-4fd1-bb86-34a55b3ea126</guid>
-    <pubDate>Wed, 14 Oct 2026 14:00:00 -0000</pubDate>
-    <itunes:duration>3765</itunes:duration>
-    <itunes:image href="https://static.libsyn.com/p/assets/f/5/6/b/f56bdf62d8937eb4/bannersquare300.jpg"/>
-  </item>
-  <item>
-    <title>Needle Drops: How pop songs first started showing up in movies</title>
-    <description>From Twenty Thousand Hertz. When a filmmaker pairs a scene with the perfect song, the results can become iconic. But when and how did movies start using popular music this way? In this episode, Dallas, Casey and Grace trace the history of “needle drops,” from a forgotten Broadway song that became an unlikely hit, to the rock ‘n’ roll record that transformed movie soundtracks, to the happy accidents behind some of</description>
-    <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/dovetail.prxu.org/18144/a452dd09-d74f-4f36-afdf-2e827690076e/251_-_Needle_Drops_Part_1_V6.mp3" length="101115106" type="audio/mpeg"/>
-    <guid isPermaLink="false">station-20K-prx_18144_a452dd09-d74f-4f36-afdf-2e827690076e</guid>
-    <pubDate>Tue, 13 Oct 2026 14:00:00 -0000</pubDate>
-    <itunes:duration>2527</itunes:duration>
-    <itunes:image href="https://f.prxu.org/18144/images/24983ab6-e43f-4b49-8c21-f3b4d461c758/Twenty_Thousand_Hertz_-_Key_Icon_-_3000x3000.jpeg"/>
-  </item>
-</channel>
+    <itunes:category text="Education"/>
+    <itunes:explicit>false</itunes:explicit>
+    <lastBuildDate>Wed, 21 Oct 2026 08:10:00 GMT</lastBuildDate>
+    <item>
+      <title>323. Turn Up the Heat: Make Conflict More Constructive</title>
+      <itunes:author>Think Fast, Talk Smart</itunes:author>
+      <description>“I’m not saying necessarily fight more, I’m saying fight better.” Conflict doesn’t have to mean avoidance or escalation. Priya Parker , expert facilitator, strategic advisor and author of The Art of Fighting: The Transformative Power of Conflict , argues there’s a third option: “healthy heat,” where disagreement is handled with enough care, curiosity, and even humor to become productive rather than destructive. In this episode of Think Fast, Talk Smart , Parker joins Matt Abrahams to rethink how we approach disagreement. She explains why practicing low-stakes conflict can prepare us for harder conversations, how teams can build better systems for working through tension, and why the goal isn’t to fight more, but to fight better. Takeaways: Conflict can be productive when you learn to hold the heat. Rather than avoiding disagreement or letting it escalate, adding care, humor, and curiosity can turn tension into something clarifying and constructive. Don’t fight more, fight better. Preparing for difficult conversations, clarifying your purpose, and creating structures for disagreement can help teams address the issues that matter instead of avoiding them. Activity: Start a grapple. Identify one issue your team keeps avoiding or turning into a logistical discussion. Give it a dedicated meeting where the explicit purpose is to debate the issue, hear different viewpoints, make a decision, and commit to what happens next. Printable Expanded Takeaways &amp; Activities Episode Reference Links: Priya Parker Priya’s Books: The Art of Gathering / The Art of Fighting Ep.174 Fix Meetings: Transform Gatherings Into Meaningful Moments Connect: Premium Signup &gt;&gt;&gt;&gt; Think Fast Talk Smart Premium Email Questions &amp; Feedback &gt;&gt;&gt; hello@fastersmarter.io Episode Transcripts &gt;&gt;&gt; Think Fast Talk Smart Website Newsletter Signup + English Language Learning &gt;&gt;&gt; FasterSmarter.io Think Fast Talk Smart &gt;&gt;&gt; LinkedIn , Instagram , YouTube Matt Abrahams &gt;&gt;&gt; LinkedIn Chapters: (00:00) - Introduction (00:55) - Healthy Heat (01:54) - Practicing Disagreement (07:29) - Conflict in the Moment (10:19) - Normalizing Conflict (14:47) - Conflict as a Signal (17:29) - Starting the Conversation (20:25) - The Final Three Questions (23:51) - Conclusion</description>
+      <pubDate>Wed, 21 Oct 2026 08:10:00 GMT</pubDate>
+      <guid isPermaLink="false">https://mgln.ai/e/p155759/op3.dev/e/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/tracking.swap.fm/track/zA4xtlPBvf2K1K9zesjz/media.transistor.fm/f08c7819/32828f60.mp3</guid>
+      <enclosure url="https://mgln.ai/e/p155759/op3.dev/e/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/tracking.swap.fm/track/zA4xtlPBvf2K1K9zesjz/media.transistor.fm/f08c7819/32828f60.mp3" length="23727491" type="audio/mpeg"/>
+      <itunes:duration>1482</itunes:duration>
+    </item>
+    <item>
+      <title>The Sightseeing Flight and the Invisible Mountain</title>
+      <itunes:author>Cautionary Tales</itunes:author>
+      <description>In November 1979, Flight 901 departs New Zealand on a sightseeing journey over Antarctica, heading directly towards a volcano. When the plane vanishes, investigators are left with a mystery: how could a seasoned pilot miss a 12,000-foot peak? As they try to piece together the incident, conflicting stories emerge, key evidence disappears, and a troubling picture takes shape - one defined by human error, deceptive illusions, and the hunt for someone to blame. For a full list of show notes, see timharford.com . See omnystudio.com/listener for privacy information.</description>
+      <pubDate>Wed, 21 Oct 2026 08:08:00 GMT</pubDate>
+      <guid isPermaLink="false">https://podtrac.com/pts/redirect.mp3/pdrl.fm/18db03/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/c0ae8c6e-22f0-4e9b-ac1c-ae390037ac53/80846d31-f5b3-4824-af9c-b4190118770f/audio.mp3?utm_source=Podcast&amp;in_playlist=7f5a4714-6b10-4ccf-a424-ae390037ac70</guid>
+      <enclosure url="https://podtrac.com/pts/redirect.mp3/pdrl.fm/18db03/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/c0ae8c6e-22f0-4e9b-ac1c-ae390037ac53/80846d31-f5b3-4824-af9c-b4190118770f/audio.mp3?utm_source=Podcast&amp;in_playlist=7f5a4714-6b10-4ccf-a424-ae390037ac70" length="38080132" type="audio/mpeg"/>
+      <itunes:duration>2376</itunes:duration>
+    </item>
+    <item>
+      <title>Nature, Nurture, and Identical Twins (with David Bessis)</title>
+      <itunes:author>EconTalk</itunes:author>
+      <description>Are your genes your destiny? Despite famous studies of identical twins that seem to answer in the affirmative, mathematician David Bessis says: Not so fast. He and EconTalk's Russ Roberts take a deep dive into the "twins reared apart" literature, showing how multiple flaws in those studies undercut their claims about heritability. Bessis demonstrates why the natural experiments are never perfect, and why differences across people in a particular time and place are no guarantee of what will happen to any one human being. They also discuss psychologist Eric Turkheimer's three laws of behavior genetics, emphasizing the role of unique experiences in shaping who we become.</description>
+      <pubDate>Wed, 21 Oct 2026 08:06:00 GMT</pubDate>
+      <guid isPermaLink="false">https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/b65361e0-68f3-40ea-bf03-b83afd9c8269/audio/216c2bff-0085-475c-963f-5b0e87be7e42/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL</guid>
+      <enclosure url="https://cdn.simplecast.com/audio/6fdba516-8381-43b0-b29f-59d05512b693/episodes/b65361e0-68f3-40ea-bf03-b83afd9c8269/audio/216c2bff-0085-475c-963f-5b0e87be7e42/default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL" length="62669067" type="audio/mpeg"/>
+      <itunes:duration>3898</itunes:duration>
+    </item>
+  </channel>
 </rss>
