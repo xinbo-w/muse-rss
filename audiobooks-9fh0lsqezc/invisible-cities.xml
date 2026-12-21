@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>看不见的城市</title>
+    <link>https://cdn.jsdelivr.net/gh/xinbo-w/muse-rss@main/audiobooks-9fh0lsqezc/invisible-cities.xml</link>
+    <language>zh-cn</language>
+    <description>看不见的城市（卡尔维诺）私人有声书</description>
+    <itunes:author>卡尔维诺</itunes:author>
+    <itunes:type>serial</itunes:type>
+    <itunes:image href="https://drive.usercontent.google.com/download?id=13i0tbQpCcUfBnXn0z8Dolc_iap6wbXUg&amp;export=download&amp;confirm=t"/>
+    <image><url>https://drive.usercontent.google.com/download?id=13i0tbQpCcUfBnXn0z8Dolc_iap6wbXUg&amp;export=download&amp;confirm=t</url><title>看不见的城市</title><link>https://cdn.jsdelivr.net/gh/xinbo-w/muse-rss@main/audiobooks-9fh0lsqezc/invisible-cities.xml</link></image>
+    <item>
+      <title>第一章</title>
+      <itunes:episode>1</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 11:00:00 +0000</pubDate>
+      <guid isPermaLink="false">invisible-cities-ep01</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1Wgc-4LggvOTmq3YmJXE1miot7HdS5b0I&amp;export=download&amp;confirm=t" length="8968070" type="audio/mpeg"/>
+      <itunes:duration>18:28</itunes:duration>
+    </item>
+    <item>
+      <title>第二章</title>
+      <itunes:episode>2</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="false">invisible-cities-ep02</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1yAHs6okmEMg9LjbMesChveV40YnWd032&amp;export=download&amp;confirm=t" length="6723206" type="audio/mpeg"/>
+      <itunes:duration>13:47</itunes:duration>
+    </item>
+    <item>
+      <title>第三章</title>
+      <itunes:episode>3</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
+      <guid isPermaLink="false">invisible-cities-ep03</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1dFhiNnYneTvQrLTuhWwwSr459Ha9hcm9&amp;export=download&amp;confirm=t" length="6611257" type="audio/mpeg"/>
+      <itunes:duration>13:33</itunes:duration>
+    </item>
+    <item>
+      <title>第四章</title>
+      <itunes:episode>4</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <guid isPermaLink="false">invisible-cities-ep04</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=16ztBNCRamSfotp3-0qHnhkQx-wrqM18b&amp;export=download&amp;confirm=t" length="5514553" type="audio/mpeg"/>
+      <itunes:duration>11:16</itunes:duration>
+    </item>
+    <item>
+      <title>第五章</title>
+      <itunes:episode>5</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+      <guid isPermaLink="false">invisible-cities-ep05</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1_pVA6oD11mXTNTI8a65KpdR1OiWGmrUK&amp;export=download&amp;confirm=t" length="4942468" type="audio/mpeg"/>
+      <itunes:duration>10:04</itunes:duration>
+    </item>
+    <item>
+      <title>第六章</title>
+      <itunes:episode>6</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
+      <guid isPermaLink="false">invisible-cities-ep06</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1mR3wZInz9rs1w5lpqLZxUW4IMPDTcLMq&amp;export=download&amp;confirm=t" length="7290244" type="audio/mpeg"/>
+      <itunes:duration>14:57</itunes:duration>
+    </item>
+    <item>
+      <title>第七章</title>
+      <itunes:episode>7</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+      <guid isPermaLink="false">invisible-cities-ep07</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1wrTZAdLanbgeoUcXMYKBWrV5JvFvwFu9&amp;export=download&amp;confirm=t" length="7570167" type="audio/mpeg"/>
+      <itunes:duration>15:32</itunes:duration>
+    </item>
+    <item>
+      <title>第八章</title>
+      <itunes:episode>8</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
+      <guid isPermaLink="false">invisible-cities-ep08</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=17BzOonDYslvzwK14zyOdXaSQKh4TS6Xn&amp;export=download&amp;confirm=t" length="5480631" type="audio/mpeg"/>
+      <itunes:duration>11:11</itunes:duration>
+    </item>
+    <item>
+      <title>第九章上</title>
+      <itunes:episode>9</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+      <guid isPermaLink="false">invisible-cities-ep09</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1ndt4TnsEk3t0hi7b9MLGLMk8PU-z-1vB&amp;export=download&amp;confirm=t" length="7815112" type="audio/mpeg"/>
+      <itunes:duration>16:03</itunes:duration>
+    </item>
+    <item>
+      <title>第九章下</title>
+      <itunes:episode>10</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 +0000</pubDate>
+      <guid isPermaLink="false">invisible-cities-ep10</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1PzD7UEGo63kzWtE01U94BRk70XRl3VyP&amp;export=download&amp;confirm=t" length="8263625" type="audio/mpeg"/>
+      <itunes:duration>17:00</itunes:duration>
+    </item>
+  </channel>
+</rss>

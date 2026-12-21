@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>ZOO</title>
+    <link>https://cdn.jsdelivr.net/gh/xinbo-w/muse-rss@main/audiobooks-9fh0lsqezc/zoo-otsuichi.xml</link>
+    <language>zh-cn</language>
+    <description>ZOO（乙一）私人有声书</description>
+    <itunes:author>乙一</itunes:author>
+    <itunes:type>serial</itunes:type>
+    <itunes:image href="https://drive.usercontent.google.com/download?id=1KJll0sSmhdRkeF_MzVkDjP5103gnKzxC&amp;export=download&amp;confirm=t"/>
+    <image><url>https://drive.usercontent.google.com/download?id=1KJll0sSmhdRkeF_MzVkDjP5103gnKzxC&amp;export=download&amp;confirm=t</url><title>ZOO</title><link>https://cdn.jsdelivr.net/gh/xinbo-w/muse-rss@main/audiobooks-9fh0lsqezc/zoo-otsuichi.xml</link></image>
+    <item>
+      <title>第一章·ZOO（上）</title>
+      <itunes:episode>1</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 11:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep01</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1RPa-AMUnUjQlPYUTnbHpgP9li4Y_OYWK&amp;export=download&amp;confirm=t" length="8458467" type="audio/mpeg"/>
+      <itunes:duration>17:32</itunes:duration>
+    </item>
+    <item>
+      <title>第一章·ZOO（下）</title>
+      <itunes:episode>2</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep02</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1p6g17EaOoGoG6kYCqiaz4RSFA4Pd3c7I&amp;export=download&amp;confirm=t" length="8358627" type="audio/mpeg"/>
+      <itunes:duration>17:20</itunes:duration>
+    </item>
+    <item>
+      <title>第二章·小饰和洋子（上）</title>
+      <itunes:episode>3</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep03</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1UC7FVOdJCzgoyixbfvo6ssvX1eKQVc6v&amp;export=download&amp;confirm=t" length="7367719" type="audio/mpeg"/>
+      <itunes:duration>15:16</itunes:duration>
+    </item>
+    <item>
+      <title>第二章·小饰和洋子（中）</title>
+      <itunes:episode>4</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep04</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1rjzDCeKlxSIGpRBlmgexJ-1dY4nVQ5Vs&amp;export=download&amp;confirm=t" length="7883815" type="audio/mpeg"/>
+      <itunes:duration>16:21</itunes:duration>
+    </item>
+    <item>
+      <title>第二章·小饰和洋子（下）</title>
+      <itunes:episode>5</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep05</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1WO_rFcovosm3pIUw39u9pycCxFcJpGYh&amp;export=download&amp;confirm=t" length="8310631" type="audio/mpeg"/>
+      <itunes:duration>17:14</itunes:duration>
+    </item>
+    <item>
+      <title>第四章·So far（远离的夫妻）（上）</title>
+      <itunes:episode>6</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep06</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=16DPjOJtTxNnED38NH3mG2a-4G_DHkR0H&amp;export=download&amp;confirm=t" length="7206647" type="audio/mpeg"/>
+      <itunes:duration>14:56</itunes:duration>
+    </item>
+    <item>
+      <title>第四章·So far（远离的夫妻）（下）</title>
+      <itunes:episode>7</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep07</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1E3lD97xNUYKafNd9yPN7ZuXWT4NProZa&amp;export=download&amp;confirm=t" length="7339127" type="audio/mpeg"/>
+      <itunes:duration>15:12</itunes:duration>
+    </item>
+    <item>
+      <title>第六章·寻找血液（上）</title>
+      <itunes:episode>8</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep08</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1OuiXT8bb7Phqdrep6sDSsayGGoxXYGXF&amp;export=download&amp;confirm=t" length="7767653" type="audio/mpeg"/>
+      <itunes:duration>16:06</itunes:duration>
+    </item>
+    <item>
+      <title>第六章·寻找血液（下）</title>
+      <itunes:episode>9</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep09</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1TM1FJe82kWS1FG-ZQaBx8JzomWaCVS8E&amp;export=download&amp;confirm=t" length="9861797" type="audio/mpeg"/>
+      <itunes:duration>20:28</itunes:duration>
+    </item>
+    <item>
+      <title>第七章·冰冷的森林里的白色房屋</title>
+      <itunes:episode>10</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep10</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1QGuncSTfDSCkfIMFPikEU3bLOO7Cnap9&amp;export=download&amp;confirm=t" length="9931502" type="audio/mpeg"/>
+      <itunes:duration>20:37</itunes:duration>
+    </item>
+    <item>
+      <title>第十章·往日夕阳下的公园里</title>
+      <itunes:episode>11</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 21:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep11</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1IAG8O5EH6489oJIaIHK8Bk_hVOLYA_Ja&amp;export=download&amp;confirm=t" length="2143594" type="audio/mpeg"/>
+      <itunes:duration>4:23</itunes:duration>
+    </item>
+    <item>
+      <title>第三章·七个房间（一）</title>
+      <itunes:episode>12</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 22:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep12</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1SomV0pTDkywaLZRGFf--TuFrChNaEzSk&amp;export=download&amp;confirm=t" length="8798307" type="audio/mpeg"/>
+      <itunes:duration>18:15</itunes:duration>
+    </item>
+    <item>
+      <title>第三章·七个房间（二）</title>
+      <itunes:episode>13</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 23:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep13</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1qBVfLbZA3FzUl42lYX402a62gdAq1zMr&amp;export=download&amp;confirm=t" length="8519331" type="audio/mpeg"/>
+      <itunes:duration>17:40</itunes:duration>
+    </item>
+    <item>
+      <title>第三章·七个房间（三）</title>
+      <itunes:episode>14</itunes:episode>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep14</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1zvj3mi6URI9af3mogncQvhJQadcHccz4&amp;export=download&amp;confirm=t" length="8362851" type="audio/mpeg"/>
+      <itunes:duration>17:20</itunes:duration>
+    </item>
+    <item>
+      <title>第三章·七个房间（四）</title>
+      <itunes:episode>15</itunes:episode>
+      <pubDate>Fri, 18 Dec 2026 01:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep15</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1wdc_6r9xGmC9fzvinWPuMpRd47Y7TgsD&amp;export=download&amp;confirm=t" length="8634915" type="audio/mpeg"/>
+      <itunes:duration>17:54</itunes:duration>
+    </item>
+    <item>
+      <title>第五章·向阳之诗（上）</title>
+      <itunes:episode>16</itunes:episode>
+      <pubDate>Fri, 18 Dec 2026 02:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep16</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1iLMwFCtMS8N4ZkuT-ha8voWLgIRZwKmN&amp;export=download&amp;confirm=t" length="7302227" type="audio/mpeg"/>
+      <itunes:duration>14:39</itunes:duration>
+    </item>
+    <item>
+      <title>第五章·向阳之诗（中）</title>
+      <itunes:episode>17</itunes:episode>
+      <pubDate>Fri, 18 Dec 2026 03:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep17</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1VxpmoZUVcK0kOTW0so3vLLCPZ6CTlDLF&amp;export=download&amp;confirm=t" length="7609619" type="audio/mpeg"/>
+      <itunes:duration>15:18</itunes:duration>
+    </item>
+    <item>
+      <title>第五章·向阳之诗（下）</title>
+      <itunes:episode>18</itunes:episode>
+      <pubDate>Fri, 18 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep18</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1KjKJmfD1mezklVIpQh7AAQvhj6s2aUyE&amp;export=download&amp;confirm=t" length="6899603" type="audio/mpeg"/>
+      <itunes:duration>13:49</itunes:duration>
+    </item>
+    <item>
+      <title>第八章·Closet（储藏室）（上）</title>
+      <itunes:episode>19</itunes:episode>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep19</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1uYwLyDs8UhPGPVnlg-fOe4aVBvHyxYN2&amp;export=download&amp;confirm=t" length="7822561" type="audio/mpeg"/>
+      <itunes:duration>15:44</itunes:duration>
+    </item>
+    <item>
+      <title>第八章·Closet（储藏室）（中）</title>
+      <itunes:episode>20</itunes:episode>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep20</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=11iUuFlhN8lDnGZfXXGB3P3NFQ8xA_3m-&amp;export=download&amp;confirm=t" length="7024033" type="audio/mpeg"/>
+      <itunes:duration>14:04</itunes:duration>
+    </item>
+    <item>
+      <title>第八章·Closet（储藏室）（下）</title>
+      <itunes:episode>21</itunes:episode>
+      <pubDate>Fri, 18 Dec 2026 07:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep21</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1hldR3ylRPRXq8hM_EBmqduOg5fmpTW4t&amp;export=download&amp;confirm=t" length="7493281" type="audio/mpeg"/>
+      <itunes:duration>15:03</itunes:duration>
+    </item>
+    <item>
+      <title>第九章·上帝的咒语（上）</title>
+      <itunes:episode>22</itunes:episode>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep22</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=10tUreuck-B0oHQ5Q02_vKdSiu-PMAFtI&amp;export=download&amp;confirm=t" length="8358421" type="audio/mpeg"/>
+      <itunes:duration>16:51</itunes:duration>
+    </item>
+    <item>
+      <title>第九章·上帝的咒语（中）</title>
+      <itunes:episode>23</itunes:episode>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep23</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1F_2THIhdQL9LweRaOaJ5UdKyzW2n6t5k&amp;export=download&amp;confirm=t" length="6409429" type="audio/mpeg"/>
+      <itunes:duration>12:48</itunes:duration>
+    </item>
+    <item>
+      <title>第九章·上帝的咒语（下）</title>
+      <itunes:episode>24</itunes:episode>
+      <pubDate>Fri, 18 Dec 2026 10:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep24</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1K30BxcY9I8FV0nula6EzTIF5m2U1HgaL&amp;export=download&amp;confirm=t" length="6935509" type="audio/mpeg"/>
+      <itunes:duration>13:53</itunes:duration>
+    </item>
+    <item>
+      <title>第十一章·在一架即将坠落的飞机里（一）</title>
+      <itunes:episode>25</itunes:episode>
+      <pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep25</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1njhAKVcolkLaq2hHtSyr3heu-2kR7-yC&amp;export=download&amp;confirm=t" length="6547891" type="audio/mpeg"/>
+      <itunes:duration>13:34</itunes:duration>
+    </item>
+    <item>
+      <title>第十一章·在一架即将坠落的飞机里（二）</title>
+      <itunes:episode>26</itunes:episode>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep26</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1Ca_WKxshpQTqtGWYhsaODnWqgUsDI3YP&amp;export=download&amp;confirm=t" length="6060787" type="audio/mpeg"/>
+      <itunes:duration>12:33</itunes:duration>
+    </item>
+    <item>
+      <title>第十一章·在一架即将坠落的飞机里（三）</title>
+      <itunes:episode>27</itunes:episode>
+      <pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep27</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1ex5h73pPjfYdj96AoX0oXGPpDt_h0upw&amp;export=download&amp;confirm=t" length="7430131" type="audio/mpeg"/>
+      <itunes:duration>15:24</itunes:duration>
+    </item>
+    <item>
+      <title>第十一章·在一架即将坠落的飞机里（四）</title>
+      <itunes:episode>28</itunes:episode>
+      <pubDate>Fri, 18 Dec 2026 14:00:00 +0000</pubDate>
+      <guid isPermaLink="false">zoo-otsuichi-ep28</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=10BTpxBufdFQDsOzSKYm9FwCV33O_W1lP&amp;export=download&amp;confirm=t" length="6218803" type="audio/mpeg"/>
+      <itunes:duration>12:52</itunes:duration>
+    </item>
+  </channel>
+</rss>

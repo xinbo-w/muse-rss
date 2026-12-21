@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>雨月物语</title>
+    <link>https://cdn.jsdelivr.net/gh/xinbo-w/muse-rss@main/audiobooks-9fh0lsqezc/yuyue-wuyu.xml</link>
+    <language>zh-cn</language>
+    <description>雨月物语（上田秋成）私人有声书</description>
+    <itunes:author>上田秋成</itunes:author>
+    <itunes:type>serial</itunes:type>
+    <itunes:image href="https://drive.usercontent.google.com/download?id=1R6kcBOLQrMBZTzxVXx-hTu45_sCO9LS8&amp;export=download&amp;confirm=t"/>
+    <image><url>https://drive.usercontent.google.com/download?id=1R6kcBOLQrMBZTzxVXx-hTu45_sCO9LS8&amp;export=download&amp;confirm=t</url><title>雨月物语</title><link>https://cdn.jsdelivr.net/gh/xinbo-w/muse-rss@main/audiobooks-9fh0lsqezc/yuyue-wuyu.xml</link></image>
+    <item>
+      <title>第一章·白峰</title>
+      <itunes:episode>1</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 11:00:00 +0000</pubDate>
+      <guid isPermaLink="false">yuyue-wuyu-ep01</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=18dmYvIDICdCL_IEvsRwgLSQB9EAM9kab&amp;export=download&amp;confirm=t" length="8433776" type="audio/mpeg"/>
+      <itunes:duration>17:12</itunes:duration>
+    </item>
+    <item>
+      <title>第二章·菊花之约</title>
+      <itunes:episode>2</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="false">yuyue-wuyu-ep02</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1PlNVoArwWPH7K4h1c3wgplpmgOH_VORa&amp;export=download&amp;confirm=t" length="8526526" type="audio/mpeg"/>
+      <itunes:duration>17:32</itunes:duration>
+    </item>
+    <item>
+      <title>第三章·夜宿荒宅</title>
+      <itunes:episode>3</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
+      <guid isPermaLink="false">yuyue-wuyu-ep03</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1nZUXPh_YXNnlpvWRFRNWor_w_r5HZrQN&amp;export=download&amp;confirm=t" length="9030424" type="audio/mpeg"/>
+      <itunes:duration>17:59</itunes:duration>
+    </item>
+    <item>
+      <title>第四章·梦应之鲤</title>
+      <itunes:episode>4</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <guid isPermaLink="false">yuyue-wuyu-ep04</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1sCadUsMxd25_2XES6hZdbxeKx4YS4346&amp;export=download&amp;confirm=t" length="4626370" type="audio/mpeg"/>
+      <itunes:duration>9:28</itunes:duration>
+    </item>
+    <item>
+      <title>第五章·佛法僧</title>
+      <itunes:episode>5</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+      <guid isPermaLink="false">yuyue-wuyu-ep05</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1ZnOmdkJtuOE0wX1EWR5078_ODmfRbLuH&amp;export=download&amp;confirm=t" length="6663529" type="audio/mpeg"/>
+      <itunes:duration>13:31</itunes:duration>
+    </item>
+    <item>
+      <title>第六章·吉备津之釜</title>
+      <itunes:episode>6</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
+      <guid isPermaLink="false">yuyue-wuyu-ep06</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1LTgjS-1zglkhXhTD754OabuE2b9d9QHP&amp;export=download&amp;confirm=t" length="8753462" type="audio/mpeg"/>
+      <itunes:duration>17:52</itunes:duration>
+    </item>
+    <item>
+      <title>第七章·蛇性之淫（上）</title>
+      <itunes:episode>7</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+      <guid isPermaLink="false">yuyue-wuyu-ep07</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=11XYXTh0ECn4qyd-M9LET4dq4_gzgp3nY&amp;export=download&amp;confirm=t" length="10006650" type="audio/mpeg"/>
+      <itunes:duration>20:29</itunes:duration>
+    </item>
+    <item>
+      <title>第七章·蛇性之淫（下）</title>
+      <itunes:episode>8</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
+      <guid isPermaLink="false">yuyue-wuyu-ep08</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1BbW28ZzHCvH4eb7slU1ev4iIC4dljY6Z&amp;export=download&amp;confirm=t" length="9511290" type="audio/mpeg"/>
+      <itunes:duration>19:27</itunes:duration>
+    </item>
+    <item>
+      <title>第八章·青头巾</title>
+      <itunes:episode>9</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+      <guid isPermaLink="false">yuyue-wuyu-ep09</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1do8ItZhF4NbO4dmcMWH30fr_B5FRSsA_&amp;export=download&amp;confirm=t" length="7458217" type="audio/mpeg"/>
+      <itunes:duration>15:10</itunes:duration>
+    </item>
+    <item>
+      <title>第九章·贫富论</title>
+      <itunes:episode>10</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 +0000</pubDate>
+      <guid isPermaLink="false">yuyue-wuyu-ep10</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1AZV0tlHTJ_QMq5Ts5CDxEmVyhkF9lXmY&amp;export=download&amp;confirm=t" length="7790386" type="audio/mpeg"/>
+      <itunes:duration>15:52</itunes:duration>
+    </item>
+  </channel>
+</rss>
