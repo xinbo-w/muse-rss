@@ -7,8 +7,8 @@
     <description>死神的精确度（伊坂幸太郎）私人有声书</description>
     <itunes:author>伊坂幸太郎</itunes:author>
     <itunes:type>serial</itunes:type>
-    <itunes:image href="https://cdn.jsdelivr.net/gh/xinbo-w/muse-rss@main/audiobooks-9fh0lsqezc/shinigami-no-seido.jpg"/>
-    <image><url>https://cdn.jsdelivr.net/gh/xinbo-w/muse-rss@main/audiobooks-9fh0lsqezc/shinigami-no-seido.jpg</url><title>死神的精确度</title><link>https://cdn.jsdelivr.net/gh/xinbo-w/muse-rss@main/audiobooks-9fh0lsqezc/shinigami-no-seido.xml</link></image>
+    <itunes:image href="https://drive.usercontent.google.com/download?id=1osUI6SiUIPX9Fwltf6c1V-dEDNo7MLbG&amp;export=download&amp;confirm=t"/>
+    <image><url>https://drive.usercontent.google.com/download?id=1osUI6SiUIPX9Fwltf6c1V-dEDNo7MLbG&amp;export=download&amp;confirm=t</url><title>死神的精确度</title><link>https://cdn.jsdelivr.net/gh/xinbo-w/muse-rss@main/audiobooks-9fh0lsqezc/shinigami-no-seido.xml</link></image>
     <item>
       <title>第一篇·死神的精确度（一）</title>
       <itunes:episode>1</itunes:episode>
@@ -66,6 +66,14 @@
       <itunes:duration>12:11</itunes:duration>
     </item>
     <item>
+      <title>第二篇·死神与藤田（四）</title>
+      <itunes:episode>8</itunes:episode>
+      <pubDate>Wed, 23 Dec 2026 03:00:00 +0000</pubDate>
+      <guid isPermaLink="false">shinigami-no-seido-ep08</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=16Xc_K5saKuzRtdTaKErHRkVBHc_d_l6v&amp;export=download&amp;confirm=t" length="4895642" type="audio/mpeg"/>
+      <itunes:duration>10:12</itunes:duration>
+    </item>
+    <item>
       <title>第二篇·死神与藤田（五）</title>
       <itunes:episode>9</itunes:episode>
       <pubDate>Wed, 23 Dec 2026 04:00:00 +0000</pubDate>
@@ -114,6 +122,14 @@
       <itunes:duration>8:42</itunes:duration>
     </item>
     <item>
+      <title>第三篇·暴风雪中的死神（六）</title>
+      <itunes:episode>15</itunes:episode>
+      <pubDate>Wed, 23 Dec 2026 10:00:00 +0000</pubDate>
+      <guid isPermaLink="false">shinigami-no-seido-ep15</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1KMqz2cGWyIqmUVqkRy5wfj8cdcoOT4H8&amp;export=download&amp;confirm=t" length="6035743" type="audio/mpeg"/>
+      <itunes:duration>12:34</itunes:duration>
+    </item>
+    <item>
       <title>第四篇·死神与恋爱（一）</title>
       <itunes:episode>16</itunes:episode>
       <pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
@@ -130,12 +146,60 @@
       <itunes:duration>8:58</itunes:duration>
     </item>
     <item>
+      <title>第四篇·死神与恋爱（三）</title>
+      <itunes:episode>18</itunes:episode>
+      <pubDate>Wed, 23 Dec 2026 13:00:00 +0000</pubDate>
+      <guid isPermaLink="false">shinigami-no-seido-ep18</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1X3YSUg06_1cGSt-b8yyPCX2nTXR-0TkP&amp;export=download&amp;confirm=t" length="6694299" type="audio/mpeg"/>
+      <itunes:duration>13:57</itunes:duration>
+    </item>
+    <item>
       <title>第四篇·死神与恋爱（四）</title>
       <itunes:episode>19</itunes:episode>
       <pubDate>Wed, 23 Dec 2026 14:00:00 +0000</pubDate>
       <guid isPermaLink="false">shinigami-no-seido-ep19</guid>
       <enclosure url="https://drive.usercontent.google.com/download?id=1sTt39WEM21DWjmjtb-LDWZUorwZi6bjd&amp;export=download&amp;confirm=t" length="6004059" type="audio/mpeg"/>
       <itunes:duration>12:30</itunes:duration>
+    </item>
+    <item>
+      <title>第四篇·死神与恋爱（五）</title>
+      <itunes:episode>20</itunes:episode>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 +0000</pubDate>
+      <guid isPermaLink="false">shinigami-no-seido-ep20</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1a83Tkf4dFNmNbMWLQPlz3Hm3mbEwuUBo&amp;export=download&amp;confirm=t" length="6072219" type="audio/mpeg"/>
+      <itunes:duration>12:39</itunes:duration>
+    </item>
+    <item>
+      <title>第四篇·死神与恋爱（六）</title>
+      <itunes:episode>21</itunes:episode>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 +0000</pubDate>
+      <guid isPermaLink="false">shinigami-no-seido-ep21</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1i0o62QadeVe9YWc7t5U-sca_dhic2nV2&amp;export=download&amp;confirm=t" length="3400539" type="audio/mpeg"/>
+      <itunes:duration>7:05</itunes:duration>
+    </item>
+    <item>
+      <title>第五篇·旅途中的死神（一）</title>
+      <itunes:episode>22</itunes:episode>
+      <pubDate>Wed, 23 Dec 2026 17:00:00 +0000</pubDate>
+      <guid isPermaLink="false">shinigami-no-seido-ep22</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1YO8eq7FaoLlZP2ERCWdVj9d9UwEFmrOP&amp;export=download&amp;confirm=t" length="3894941" type="audio/mpeg"/>
+      <itunes:duration>8:07</itunes:duration>
+    </item>
+    <item>
+      <title>第五篇·旅途中的死神（二）</title>
+      <itunes:episode>23</itunes:episode>
+      <pubDate>Wed, 23 Dec 2026 18:00:00 +0000</pubDate>
+      <guid isPermaLink="false">shinigami-no-seido-ep23</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=18scFJaZtYekQ8PB5Orc2lFCGxHmErk4Z&amp;export=download&amp;confirm=t" length="6212957" type="audio/mpeg"/>
+      <itunes:duration>12:56</itunes:duration>
+    </item>
+    <item>
+      <title>第五篇·旅途中的死神（三）</title>
+      <itunes:episode>24</itunes:episode>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <guid isPermaLink="false">shinigami-no-seido-ep24</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1jA8Bc_mIiC2E6Q9crloP_pcoS80tmHhc&amp;export=download&amp;confirm=t" length="5121821" type="audio/mpeg"/>
+      <itunes:duration>10:40</itunes:duration>
     </item>
     <item>
       <title>第五篇·旅途中的死神（四）</title>
@@ -184,6 +248,30 @@
       <guid isPermaLink="false">shinigami-no-seido-ep30</guid>
       <enclosure url="https://drive.usercontent.google.com/download?id=1ZQ1WUEhsG6man7AIBReKnEO2ZA9q1Cvj&amp;export=download&amp;confirm=t" length="4724957" type="audio/mpeg"/>
       <itunes:duration>9:50</itunes:duration>
+    </item>
+    <item>
+      <title>第六篇·死神与老妇人（二）</title>
+      <itunes:episode>31</itunes:episode>
+      <pubDate>Thu, 24 Dec 2026 02:00:00 +0000</pubDate>
+      <guid isPermaLink="false">shinigami-no-seido-ep31</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1XV8sIP0aarTppFkNNwEddcSGzWTx07Yg&amp;export=download&amp;confirm=t" length="4067165" type="audio/mpeg"/>
+      <itunes:duration>8:28</itunes:duration>
+    </item>
+    <item>
+      <title>第六篇·死神与老妇人（三）</title>
+      <itunes:episode>32</itunes:episode>
+      <pubDate>Thu, 24 Dec 2026 03:00:00 +0000</pubDate>
+      <guid isPermaLink="false">shinigami-no-seido-ep32</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1D0o24lwSM8ck_BObZtdLy8lC_mWXerp4&amp;export=download&amp;confirm=t" length="4407965" type="audio/mpeg"/>
+      <itunes:duration>9:11</itunes:duration>
+    </item>
+    <item>
+      <title>第六篇·死神与老妇人（四）</title>
+      <itunes:episode>33</itunes:episode>
+      <pubDate>Thu, 24 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">shinigami-no-seido-ep33</guid>
+      <enclosure url="https://drive.usercontent.google.com/download?id=1bXeC-0CFTjKiVVc8XsP7RRJzNNdMnrjo&amp;export=download&amp;confirm=t" length="4496861" type="audio/mpeg"/>
+      <itunes:duration>9:22</itunes:duration>
     </item>
     <item>
       <title>第六篇·死神与老妇人（五）</title>
